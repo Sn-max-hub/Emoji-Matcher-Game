@@ -1,2 +1,8 @@
-# Emoji-Matcher-Game
-Emoji Matcher is an interactive memory-based game where players match emoji pairs across multiple levels. The game tracks the number of moves and time taken to complete each level. It is developed using HTML, CSS, and JavaScript.
+# Emoji matching game
+
+## <b> [Click here to Play the GAME!!](https://vectorstatic.github.io/Memory-Matching-Game/)
+
+
+This project is made using HTML,CSS &amp; JavaScript.
+
+It's a simple online memory matching game, which contains various levels.
