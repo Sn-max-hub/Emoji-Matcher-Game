@@ -1,8 +1,8 @@
-# Emoji matching game
+# Emoji matcher game
 
-## <b> [Click here to Play the GAME!!](https://vectorstatic.github.io/Memory-Matching-Game/)
+## <b> [Click here to Play the GAME!!](https://sn-max-hub.github.io/Emoji-Matcher-Game/)
 
 
 This project is made using HTML,CSS &amp; JavaScript.
 
-It's a simple online memory matching game, which contains various levels.
+It's a simple online emoji matching game, which contains various levels.
